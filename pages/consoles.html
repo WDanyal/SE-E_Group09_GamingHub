@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Consoles — Gaming Hub</title>
+  <link rel="stylesheet" href="../css/specs.css">
+  <script src="../js/specs.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="consoles.html" class="brand">
+        <span class="brand-mark" aria-hidden="true">GH</span>
+        <span>Gaming Hub</span>
+      </a>
+
+      <button
+        type="button"
+        class="nav-toggle"
+        data-nav-toggle
+        aria-expanded="false"
+        aria-controls="primary-nav"
+      >
+        Menu
+      </button>
+
+      <nav aria-label="Primary navigation">
+        <ul id="primary-nav" class="nav-list" data-nav-list>
+          <li><a href="consoles.html" class="nav-link active" aria-current="page">Consoles</a></li>
+          <li><a href="gear.html" class="nav-link">Gear</a></li>
+          <li><a href="specs.html" class="nav-link">Specs</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <span class="eyebrow">Platforms &amp; Systems</span>
+        <h1 class="page-title">Gaming Consoles</h1>
+        <p class="page-subtitle">
+          A clean breakdown of current living-room and handheld gaming consoles—covering core platform details, standout strengths, and quick comparison notes.
+        </p>
+
+        <div class="filter-bar" role="group" aria-label="Filter consoles by form factor">
+          <button type="button" class="filter-btn is-active" data-filter="all" aria-pressed="true">All Platforms</button>
+          <button type="button" class="filter-btn" data-filter="home" aria-pressed="false">Home Console</button>
+          <button type="button" class="filter-btn" data-filter="handheld" aria-pressed="false">Handheld</button>
+          <button type="button" class="filter-btn" data-filter="hybrid" aria-pressed="false">Hybrid</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2 class="section-title">Featured Platforms</h2>
+            <p class="section-desc">Compare architecture, target display output, and ecosystem highlights.</p>
+          </div>
+          <span class="result-count" data-result-count></span>
+        </div>
+
+        <div class="card-grid" data-filter-grid>
+          <article class="card" data-category="home">
+            <div class="card-top">
+              <div>
+                <h3 class="card-title">PlayStation 5</h3>
+                <p class="card-meta">Sony Interactive Entertainment</p>
+              </div>
+              <span class="badge badge--accent">Home</span>
+            </div>
+            <p class="card-summary">
+              High-speed custom SSD architecture paired with immersive DualSense haptics and a deep single-player exclusive library.
+            </p>
+            <dl class="spec-list">
+              <div class="spec-row">
+                <dt class="spec-label">Target Output</dt>
+                <dd class="spec-value">4K @ 60–120 Hz</dd>
+              </div>
+              <div class="spec-row">
+                <dt class="spec-label">Storage</dt>
+                <dd class="spec-value">1 TB Custom NVMe</dd>
+              </div>
+              <div class="spec-row">
+                <dt class="spec-label">Expansion</dt>
+                <dd class="spec-value">M.2 PCIe 4.0 Slot</dd>
+              </div>
+            </dl>
+            <ul class="bullet-list">
+              <li>Ultra-fast load times and 3D Tempest audio engine</li>
+              <li>Adaptive triggers and precise haptic feedback</li>
+              <li>Expandable with standard off-the-shelf NVMe SSDs</li>
+            </ul>
+            <p class="card-note">
+              <strong>Quick Note:</strong> Best fit if you prioritize Sony first-party exclusives and immersive controller feedback.
+            </p>
+          </article>
+
+          <article class="card" data-category="home">
+            <div class="card-top">
+              <div>
+                <h3 class="card-title">Xbox Series X</h3>
+                <p class="card-meta">Microsoft Gaming</p>
+              </div>
+              <span class="badge badge--emerald">Home</span>
+            </div>
+            <p class="card-summary">
+              Quiet tower-style console built around raw GPU throughput, Quick Resume multitasking, and broad backward compatibility.
+            </p>
+            <dl class="spec-list">
+              <div class="spec-row">
+                <dt class="spec-label">Target Output</dt>
+                <dd class="spec-value">4K @ 60–120 Hz</dd>
+              </div>
+              <div class="spec-row">
+                <dt class="spec-label">Storage</dt>
+                <dd class="spec-value">1 TB NVMe SSD</dd>
+              </div>
+              <div class="spec-row">
+                <dt class="spec-label">Expansion</dt>
+                <dd class="spec-value">Expansion Card</dd>
+              </div>
+            </dl>
+            <ul class="bullet-list">
+              <li>Quick Resume suspends multiple games simultaneously</li>
+              <li>Strong value via Game Pass catalog &amp; cross-save</li>
+              <li>4-generation backward compatibility with FPS Boost</li>
+            </ul>
+            <p class="card-note">
+              <strong>Quick Note:</strong> Ideal for subscription-based play across console and Windows PC with shared saves.
+            </p>
+          </article>
+
+          <article class="card" data-category="home">
+            <div class="card-top">
+              <div>
+                <h3 class="card-title">Xbox Series S</h3>
+                <p class="card-meta">Microsoft Gaming</p>
+              </div>
+              <span class="badge">Compact</span>
+            </div>
+            <p class="card-summary">
+              All-digital entry console sharing the same CPU family and fast SSD architecture at a much smaller footprint and budget.
+            </p>
+            <dl class="spec-list">
+              <div class="spec-row">
+                <dt class="spec-label">Target Output</dt>
+                <dd class="spec-value">1080p–1440p @ 60 Hz</dd>
+              </div>
+              <div class="spec-row">
+                <dt class="spec-label">Storage</dt>
+                <dd class="spec-value">512 GB / 1 TB NVMe</dd>
+              </div>
+              <div class="spec-row">
+                <dt class="spec-label">Optical Drive</dt>
+                <dd class="spec-value">Digital Only</dd>
+              </div>
+            </dl>
+            <ul class="bullet-list">
+              <li>Smallest current-gen footprint; easy desk or travel setup</li>
+              <li>Plays the full current-gen Xbox library</li>
+              <li>Great secondary console for 1080p monitors</li>
+            </ul>
+            <p class="card-note">
+              <strong>Quick Note:</strong> Best budget entry point, though 512 GB base models fill up quickly without storage management.
+            </p>
+          </article>
+
+          <article class="card" data-category="hybrid handheld">
+            <div class="card-top">
+              <div>
+                <h3 class="card-title">Nintendo Switch OLED</h3>
+                <p class="card-meta">Nintendo</p>
+              </div>
+              <span class="badge badge--amber">Hybrid</span>
+            </div>
+            <p class="card-summary">
+              Seamless TV-to-handheld hybrid console centered around vibrant OLED portability and unmatched family and first-party titles.
+            </p>
+            <dl class="spec-list">
+              <div class="spec-row">
+                <dt class="spec-label">Display</dt>
+                <dd class="spec-value">7" 720p OLED</dd>
+              </div>
+              <div class="spec-row">
+                <dt class="spec-label">Docked Output</dt>
+                <dd class="spec-value">1080p @ 60 Hz</dd>
+              </div>
+              <div class="spec-row">
+                <dt class="spec-label">Storage</dt>
+                <dd class="spec-value">64 GB + microSD</dd>
+              </div>
+            </dl>
+            <ul class="bullet-list">
+              <li>Instant tabletop, handheld, or docked living-room play</li>
+              <li>Detachable Joy-Con controllers for local co-op</li>
+              <li>Deep catalog of Nintendo exclusives &amp; indie hits</li>
+            </ul>
+            <p class="card-note">
+              <strong>Quick Note:</strong> Unbeatable for local multiplayer and Nintendo franchises, though hardware trails 4K systems.
+            </p>
+          </article>
+
+          <article class="card" data-category="handheld">
+            <div class="card-top">
+              <div>
+                <h3 class="card-title">Steam Deck OLED</h3>
+                <p class="card-meta">Valve</p>
+              </div>
+              <span class="badge badge--accent">Handheld PC</span>
+            </div>
+            <p class="card-summary">
+              Console-like handheld running SteamOS with a 90 Hz HDR OLED screen, trackpads, and instant sleep/resume for PC libraries.
+            </p>
+            <dl class="spec-list">
+              <div class="spec-row">
+                <dt class="spec-label">Display</dt>
+                <dd class="spec-value">7.4" 800p 90 Hz OLED</dd>
+              </div>
+              <div class="spec-row">
+                <dt class="spec-label">Storage</dt>
+                <dd class="spec-value">512 GB / 1 TB NVMe</dd>
+              </div>
+              <div class="spec-row">
+                <dt class="spec-label">Battery Life</dt>
+                <dd class="spec-value">3–12 Hours</dd>
+              </div>
+            </dl>
+            <ul class="bullet-list">
+              <li>Direct access to existing Steam PC library &amp; cloud saves</li>
+              <li>Dual trackpads and 4 back buttons for custom layouts</li>
+              <li>Strong battery efficiency on indie and older AAA games</li>
+            </ul>
+            <p class="card-note">
+              <strong>Quick Note:</strong> Top choice for PC gamers wanting console simplicity, though some anti-cheat games require Windows.
+            </p>
+          </article>
+
+          <article class="card" data-category="handheld">
+            <div class="card-top">
+              <div>
+                <h3 class="card-title">ASUS ROG Ally X</h3>
+                <p class="card-meta">ASUS Republic of Gamers</p>
+              </div>
+              <span class="badge">Handheld PC</span>
+            </div>
+            <p class="card-summary">
+              High-refresh Windows 11 gaming handheld equipped with an 80 Wh battery, 24 GB RAM, and full compatibility across PC launchers.
+            </p>
+            <dl class="spec-list">
+              <div class="spec-row">
+                <dt class="spec-label">Display</dt>
+                <dd class="spec-value">7" 1080p 120 Hz VRR</dd>
+              </div>
+              <div class="spec-row">
+                <dt class="spec-label">Memory / SSD</dt>
+                <dd class="spec-value">24 GB / 1 TB 2280</dd>
+              </div>
+              <div class="spec-row">
+                <dt class="spec-label">Battery</dt>
+                <dd class="spec-value">80 Wh</dd>
+              </div>
+            </dl>
+            <ul class="bullet-list">
+              <li>120 Hz VRR display smooths fluctuating frame rates</li>
+              <li>Runs Steam, Game Pass, Epic, and anti-cheat titles natively</li>
+              <li>Standard M.2 2280 SSD makes upgrades straightforward</li>
+            </ul>
+            <p class="card-note">
+              <strong>Quick Note:</strong> Higher raw performance and launcher flexibility, balanced by typical Windows handheld setup.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2 class="section-title">Quick Platform Comparison</h2>
+            <p class="section-desc">At-a-glance summary to match a system to how and where you play.</p>
+          </div>
+        </div>
+
+        <div class="table-wrap">
+          <table class="comparison-table">
+            <thead>
+              <tr>
+                <th scope="col">Console</th>
+                <th scope="col">Form Factor</th>
+                <th scope="col">Primary Resolution</th>
+                <th scope="col">Key Advantage</th>
+                <th scope="col">Best For</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">PlayStation 5</th>
+                <td>Home Console</td>
+                <td class="mono">4K / 60–120 Hz</td>
+                <td>DualSense haptics &amp; fast SSD</td>
+                <td>Blockbuster single-player exclusives</td>
+              </tr>
+              <tr>
+                <th scope="row">Xbox Series X</th>
+                <td>Home Console</td>
+                <td class="mono">4K / 60–120 Hz</td>
+                <td>Quick Resume &amp; Game Pass</td>
+                <td>Multi-game subscriptions &amp; PC cross-save</td>
+              </tr>
+              <tr>
+                <th scope="row">Xbox Series S</th>
+                <td>Compact Home</td>
+                <td class="mono">1080p–1440p</td>
+                <td>Low entry cost &amp; small size</td>
+                <td>Budget 1080p setups &amp; digital libraries</td>
+              </tr>
+              <tr>
+                <th scope="row">Switch OLED</th>
+                <td>Hybrid</td>
+                <td class="mono">720p / 1080p Docked</td>
+                <td>Seamless TV + couch co-op</td>
+                <td>Nintendo franchises &amp; travel play</td>
+              </tr>
+              <tr>
+                <th scope="row">Steam Deck OLED</th>
+                <td>Handheld PC</td>
+                <td class="mono">800p / 90 Hz OLED</td>
+                <td>Console-like SteamOS UI</td>
+                <td>Portable Steam backlog &amp; indies</td>
+              </tr>
+              <tr>
+                <th scope="row">ROG Ally X</th>
+                <td>Handheld PC</td>
+                <td class="mono">1080p / 120 Hz VRR</td>
+                <td>Full Windows + 80 Wh battery</td>
+                <td>Multi-launcher &amp; higher-wattage AAA play</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-brand"><strong>Gaming Hub</strong> — Clean hardware &amp; platform reference.</p>
+      <nav aria-label="Footer navigation" class="footer-links">
+        <a href="consoles.html" class="active">Consoles</a>
+        <a href="gear.html">Gear</a>
+        <a href="specs.html">Specs</a>
+      </nav>
+      <p class="footer-copy">Built with semantic HTML, shared CSS, and vanilla JavaScript.</p>
+    </div>
+  </footer>
+</body>
+</html>
