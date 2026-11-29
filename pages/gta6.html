@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gaming Hub — Grand Theft Auto VI</title>
+  <link rel="stylesheet" href="../css/style-main.css" />
+    <style>
+      /* Subtle readability and hover/focus polish */
+      .card {
+        padding: 1.5rem;
+        transition: transform 0.18s ease, border-color 0.18s ease,
+          background-color 0.18s ease, box-shadow 0.18s ease;
+      }
+
+      .card:hover,
+      .card:focus-within {
+        border-color: rgba(56, 189, 248, 0.42);
+        box-shadow: 0 12px 28px rgba(2, 6, 23, 0.5),
+          0 0 0 1px rgba(56, 189, 248, 0.15);
+      }
+
+      .card-title {
+        font-size: 1.18rem;
+      }
+
+      .card-desc {
+        font-size: 0.96rem;
+        line-height: 1.65;
+      }
+
+      .meta-row {
+        font-size: 0.96rem;
+      }
+
+      .btn {
+        padding: 0.75rem 1.3rem;
+        font-size: 0.96rem;
+        transition: background-color 0.18s ease, border-color 0.18s ease,
+          transform 0.15s ease, color 0.18s ease, box-shadow 0.18s ease;
+      }
+
+      .btn-secondary:hover {
+        border-color: rgba(56, 189, 248, 0.5);
+        box-shadow: 0 0 0 3px var(--accent-soft);
+      }
+
+      .btn-primary:hover {
+        box-shadow: 0 6px 18px rgba(56, 189, 248, 0.25);
+      }
+
+      .btn-gta:hover {
+        box-shadow: 0 6px 18px rgba(244, 63, 94, 0.28);
+      }
+
+      .filter-btn {
+        padding: 0.5rem 1rem;
+        font-size: 0.9rem;
+      }
+
+      .filter-btn:hover {
+        border-color: rgba(56, 189, 248, 0.5);
+        background-color: rgba(56, 189, 248, 0.08);
+      }
+
+      [data-copy-code] {
+        padding: 0.45rem 0.9rem;
+        font-size: 0.88rem;
+      }
+
+      a:focus-visible,
+      button:focus-visible {
+        outline: 2px solid var(--accent);
+        outline-offset: 2px;
+        box-shadow: 0 0 0 4px var(--accent-soft);
+      }
+    </style>
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container nav-bar">
+        <a class="brand" href="../index.html">
+          <span class="brand-mark" aria-hidden="true">GH</span>
+          <span>Gaming Hub</span>
+        </a>
+        <nav aria-label="Main navigation">
+          <ul class="nav-links">
+            <li><a href="../index.html">Home</a></li>
+            <li><a href="trending.html">Trending</a></li>
+            <li><a href="gta6.html" aria-current="page">GTA 6</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container">
+      <!-- GTA 6 Hero Overview -->
+      <section class="spotlight" aria-labelledby="gta6-title">
+        <div class="spotlight-grid">
+          <div>
+            <span class="badge badge-gta">Featured Title</span>
+            <h1 id="gta6-title">Grand Theft Auto VI</h1>
+            <p>
+              Set in the sun-soaked state of Leonida, home to the neon-drenched
+              streets of Vice City, GTA 6 delivers Rockstar Games' largest and
+              most immersive open-world experience yet.
+            </p>
+            <div class="actions-row">
+              <button
+                class="btn btn-secondary btn-watchlist"
+                type="button"
+                data-watchlist-id="gta-6"
+                aria-pressed="false"
+              >
+                + Watchlist
+              </button>
+              <a class="btn btn-secondary" href="../index.html">&larr; Back to Home</a>
+              <a class="btn btn-primary" href="trending.html">View Top 4 Trending</a>
+            </div>
+          </div>
+
+          <aside class="meta-panel" aria-label="Release and Platform Details">
+            <div class="meta-row">
+              <span class="meta-label">Developer</span>
+              <span class="meta-value">Rockstar Games</span>
+            </div>
+            <div class="meta-row">
+              <span class="meta-label">Consoles at Launch</span>
+              <span class="meta-value">PS5 &amp; Xbox Series X|S</span>
+            </div>
+            <div class="meta-row">
+              <span class="meta-label">World Setting</span>
+              <span class="meta-value">State of Leonida / Vice City</span>
+            </div>
+            <div class="meta-row">
+              <span class="meta-label">Lead Characters</span>
+              <span class="meta-value">Lucia &amp; Jason</span>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <!-- Key Highlights -->
+      <section class="section" aria-labelledby="highlights-heading">
+        <div class="section-header">
+          <div>
+            <h2 class="section-title" id="highlights-heading">Key Highlights</h2>
+            <p class="section-subtitle">
+              What makes GTA 6 the most anticipated release on Gaming Hub.
+            </p>
+          </div>
+        </div>
+
+        <div class="card-grid-2">
+          <article class="card">
+            <div>
+              <span class="badge badge-gta">Setting</span>
+              <h3 class="card-title">Leonida &amp; Vice City</h3>
+              <p class="card-desc">
+                Explore a modern open world stretching from Vice City's beachfront
+                skyline to surrounding wetlands, highways, and coastal towns.
+              </p>
+            </div>
+          </article>
+
+          <article class="card">
+            <div>
+              <span class="badge">Storyline</span>
+              <h3 class="card-title">Dual-Protagonist Narrative</h3>
+              <p class="card-desc">
+                Follow Lucia and her partner as they navigate high-stakes heists,
+                rival crews, and survival across a fast-moving criminal underworld.
+              </p>
+            </div>
+          </article>
+
+          <article class="card">
+            <div>
+              <span class="badge">Platforms</span>
+              <h3 class="card-title">Current-Gen Console Focus</h3>
+              <p class="card-desc">
+                Built specifically for PlayStation 5 and Xbox Series X|S hardware
+                for dense crowds, lighting fidelity, and seamless streaming.
+              </p>
+            </div>
+          </article>
+
+          <article class="card">
+            <div>
+              <span class="badge">World Detail</span>
+              <h3 class="card-title">Living Open-World Simulation</h3>
+              <p class="card-desc">
+                Dynamic NPC routines, social media-driven events, and upgraded
+                vehicle physics bring Leonida's streets and waterways to life.
+              </p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Classic GTA Cheats & Codes -->
+      <section class="section" aria-labelledby="cheats-heading">
+        <div class="section-header">
+          <div>
+            <h2 class="section-title" id="cheats-heading">Classic GTA Cheats &amp; Codes</h2>
+            <p class="section-subtitle">
+              Quick-reference classic cheat codes with one-click copy and saved bookmarks.
+            </p>
+          </div>
+          <button
+            id="toggle-cheats-btn"
+            class="btn btn-gta"
+            type="button"
+            aria-expanded="false"
+            aria-controls="cheats-panel"
+          >
+            Show Cheats &amp; Codes
+          </button>
+        </div>
+
+        <div id="cheats-panel" class="is-hidden">
+          <div class="toolbar" role="region" aria-label="Cheat bookmarks summary">
+            <span class="card-desc">
+              Copy a classic GTA code or bookmark your favorites for later.
+            </span>
+            <div class="watchlist-counter">
+              Bookmarked Cheats: <strong id="cheats-bookmark-count">0</strong>
+            </div>
+          </div>
+
+          <div class="card-grid-2">
+            <article class="card">
+              <div>
+                <div class="card-top">
+                  <span class="badge badge-gta">Wanted</span>
+                  <button
+                    class="filter-btn"
+                    type="button"
+                    data-cheat-bookmark="wanted-level-down"
+                    aria-pressed="false"
+                  >
+                    Bookmark
+                  </button>
+                </div>
+                <h3 class="card-title">Wanted Level Down</h3>
+                <p class="card-desc">
+                  Lowers your current police wanted level by one star.
+                </p>
+              </div>
+              <div
+                style="
+                  display: flex;
+                  align-items: center;
+                  justify-content: space-between;
+                  gap: 0.75rem;
+                  padding: 0.65rem 0.85rem;
+                  border-radius: var(--radius-sm);
+                  background: rgba(11, 15, 23, 0.65);
+                  border: 1px solid var(--border-subtle);
+                "
+              >
+                <code style="font-size: 0.95rem; font-weight: 700; color: var(--accent);">
+                  LAWYERUP
+                </code>
+                <button
+                  class="btn btn-secondary"
+                  type="button"
+                  data-copy-code="LAWYERUP"
+                  aria-label="Copy Wanted Level Down code"
+                >
+                  Copy
+                </button>
+              </div>
+            </article>
+
+            <article class="card">
+              <div>
+                <div class="card-top">
+                  <span class="badge badge-gta">Vehicle</span>
+                  <button
+                    class="filter-btn"
+                    type="button"
+                    data-cheat-bookmark="spawn-helicopter"
+                    aria-pressed="false"
+                  >
+                    Bookmark
+                  </button>
+                </div>
+                <h3 class="card-title">Spawn Helicopter</h3>
+                <p class="card-desc">
+                  Spawns a Buzzard Attack Chopper right near your location.
+                </p>
+              </div>
+              <div
+                style="
+                  display: flex;
+                  align-items: center;
+                  justify-content: space-between;
+                  gap: 0.75rem;
+                  padding: 0.65rem 0.85rem;
+                  border-radius: var(--radius-sm);
+                  background: rgba(11, 15, 23, 0.65);
+                  border: 1px solid var(--border-subtle);
+                "
+              >
+                <code style="font-size: 0.95rem; font-weight: 700; color: var(--accent);">
+                  BUZZOFF
+                </code>
+                <button
+                  class="btn btn-secondary"
+                  type="button"
+                  data-copy-code="BUZZOFF"
+                  aria-label="Copy Spawn Helicopter code"
+                >
+                  Copy
+                </button>
+              </div>
+            </article>
+
+            <article class="card">
+              <div>
+                <div class="card-top">
+                  <span class="badge badge-gta">Player</span>
+                  <button
+                    class="filter-btn"
+                    type="button"
+                    data-cheat-bookmark="invincibility"
+                    aria-pressed="false"
+                  >
+                    Bookmark
+                  </button>
+                </div>
+                <h3 class="card-title">Invincibility</h3>
+                <p class="card-desc">
+                  Makes your character invincible for 5 minutes against damage.
+                </p>
+              </div>
+              <div
+                style="
+                  display: flex;
+                  align-items: center;
+                  justify-content: space-between;
+                  gap: 0.75rem;
+                  padding: 0.65rem 0.85rem;
+                  border-radius: var(--radius-sm);
+                  background: rgba(11, 15, 23, 0.65);
+                  border: 1px solid var(--border-subtle);
+                "
+              >
+                <code style="font-size: 0.95rem; font-weight: 700; color: var(--accent);">
+                  PAINKILLER
+                </code>
+                <button
+                  class="btn btn-secondary"
+                  type="button"
+                  data-copy-code="PAINKILLER"
+                  aria-label="Copy Invincibility code"
+                >
+                  Copy
+                </button>
+              </div>
+            </article>
+
+            <article class="card">
+              <div>
+                <div class="card-top">
+                  <span class="badge badge-gta">Health</span>
+                  <button
+                    class="filter-btn"
+                    type="button"
+                    data-cheat-bookmark="max-health-armor"
+                    aria-pressed="false"
+                  >
+                    Bookmark
+                  </button>
+                </div>
+                <h3 class="card-title">Max Health &amp; Armor</h3>
+                <p class="card-desc">
+                  Refills your health and armor bars to 100% instantly.
+                </p>
+              </div>
+              <div
+                style="
+                  display: flex;
+                  align-items: center;
+                  justify-content: space-between;
+                  gap: 0.75rem;
+                  padding: 0.65rem 0.85rem;
+                  border-radius: var(--radius-sm);
+                  background: rgba(11, 15, 23, 0.65);
+                  border: 1px solid var(--border-subtle);
+                "
+              >
+                <code style="font-size: 0.95rem; font-weight: 700; color: var(--accent);">
+                  TURTLE
+                </code>
+                <button
+                  class="btn btn-secondary"
+                  type="button"
+                  data-copy-code="TURTLE"
+                  aria-label="Copy Max Health and Armor code"
+                >
+                  Copy
+                </button>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <span>Gaming Hub &mdash; Group 09</span>
+        <a href="../index.html">&larr; Return to Gaming Hub Home</a>
+      </div>
+    </footer>
+  </body>
+</html>
