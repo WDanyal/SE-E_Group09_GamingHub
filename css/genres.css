@@ -1,21 +1,21 @@
 /* ==========================================================================
-   Gaming Hub — Genres Page Stylesheet
+   Gaming Hub — Genres Page Stylesheet (Unified Theme & Navbar)
    ========================================================================== */
 
 :root {
-  --bg-primary: #0f1419;
-  --bg-secondary: #151c24;
-  --bg-card: #1a222d;
-  --bg-card-hover: #202a37;
-  --border-color: #293545;
-  --border-strong: #3a4a5e;
+  --bg-primary: #0b0f17;
+  --bg-secondary: #121826;
+  --bg-card: #121826;
+  --bg-card-hover: #192234;
+  --border-color: #243047;
+  --border-strong: #334463;
 
   --text-primary: #f1f5f9;
   --text-secondary: #94a3b8;
   --text-muted: #64748b;
 
   --accent: #38bdf8;
-  --accent-soft: rgba(56, 189, 248, 0.12);
+  --accent-soft: rgba(56, 189, 248, 0.14);
 
   --radius-sm: 6px;
   --radius-md: 10px;
@@ -40,8 +40,8 @@ body {
   min-height: 100vh;
   display: flex;
   flex-direction: column;
-  background-color: var(--bg-primary);
-  color: var(--text-primary);
+  background-color: #0b0f17 !important;
+  color: #f1f5f9 !important;
   font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
     Oxygen, Ubuntu, Cantarell, sans-serif;
   font-size: 16px;
@@ -81,28 +81,32 @@ main {
   padding: 2.5rem 0 4rem;
 }
 
-/* Header & Navbar */
+/* Header & Navbar (Matches Consoles Navbar) */
 .site-header {
   position: sticky;
   top: 0;
   z-index: 100;
-  background-color: rgba(21, 28, 36, 0.92);
+  background-color: rgba(11, 15, 23, 0.94) !important;
   backdrop-filter: blur(10px);
-  border-bottom: 1px solid var(--border-color);
+  border-bottom: 1px solid #243047 !important;
 }
 
-.navbar {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
+.navbar,
+.nav-bar {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  flex-wrap: nowrap !important;
   min-height: 64px;
-  gap: 1rem;
+  gap: 1rem !important;
 }
 
 .brand {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.6rem;
+  display: flex !important;
+  align-items: center !important;
+  gap: 0.5rem !important;
+  white-space: nowrap !important;
+  flex-shrink: 0 !important;
   font-size: 1.125rem;
   font-weight: 700;
   letter-spacing: -0.01em;
@@ -122,38 +126,43 @@ main {
 }
 
 .nav-links {
-  display: flex;
-  align-items: center;
-  gap: 0.35rem;
+  display: flex !important;
+  flex-wrap: nowrap !important;
+  align-items: center !important;
+  gap: 0.45rem !important;
+  list-style: none !important;
+  margin: 0 !important;
+  padding: 0 !important;
 }
 
+.nav-links a,
 .nav-link {
-  padding: 0.45rem 0.85rem;
-  border-radius: var(--radius-sm);
+  display: inline-block !important;
+  text-decoration: none !important;
+  padding: 0.4rem 0.65rem !important;
+  border-radius: 0.5rem !important;
+  white-space: nowrap !important;
   color: var(--text-secondary);
   font-size: 0.95rem;
   font-weight: 500;
   transition: color var(--transition), background-color var(--transition);
 }
 
+.nav-links a:hover,
 .nav-link:hover {
   color: var(--text-primary);
-  background-color: rgba(255, 255, 255, 0.04);
+  background-color: rgba(255, 255, 255, 0.05);
 }
 
+.nav-links a.active,
+.nav-links a[aria-current="page"],
 .nav-link.active {
   color: var(--accent);
   background-color: var(--accent-soft);
 }
 
 .nav-toggle {
-  display: none;
-  background: transparent;
-  border: 1px solid var(--border-color);
-  border-radius: var(--radius-sm);
-  padding: 0.4rem 0.65rem;
-  color: var(--text-primary);
-  cursor: pointer;
+  display: none !important;
 }
 
 /* Page Header */
@@ -206,6 +215,55 @@ main {
   color: var(--text-muted);
 }
 
+/* Genre Overview Strip (Fixes the White Category Cards) */
+.genre-cards-grid {
+  display: grid !important;
+  grid-template-columns: repeat(auto-fill, minmax(195px, 1fr)) !important;
+  gap: 0.9rem !important;
+  margin-bottom: 2rem !important;
+}
+
+.genre-card {
+  display: block !important;
+  width: 100% !important;
+  text-align: left !important;
+  background-color: #121826 !important;
+  border: 1px solid #243047 !important;
+  border-radius: var(--radius-md) !important;
+  padding: 1rem 1.1rem !important;
+  cursor: pointer !important;
+  transition: border-color var(--transition), background-color var(--transition) !important;
+}
+
+.genre-card:hover {
+  border-color: var(--border-strong) !important;
+  background-color: #192234 !important;
+}
+
+.genre-card.active {
+  border-color: var(--accent) !important;
+  background-color: var(--accent-soft) !important;
+}
+
+.genre-card-title {
+  display: block !important;
+  font-size: 1rem !important;
+  font-weight: 600 !important;
+  color: var(--text-primary) !important;
+  margin-bottom: 0.25rem !important;
+}
+
+.genre-card.active .genre-card-title {
+  color: var(--accent) !important;
+}
+
+.genre-card-desc {
+  display: block !important;
+  font-size: 0.82rem !important;
+  color: var(--text-secondary) !important;
+  line-height: 1.4 !important;
+}
+
 /* Filter Bar & Tabs */
 .filter-bar {
   display: flex;
@@ -215,11 +273,11 @@ main {
 }
 
 .filter-btn {
-  padding: 0.45rem 0.95rem;
-  border-radius: 999px;
-  border: 1px solid var(--border-color);
-  background-color: var(--bg-secondary);
-  color: var(--text-secondary);
+  padding: 0.45rem 0.95rem !important;
+  border-radius: 999px !important;
+  border: 1px solid var(--border-color) !important;
+  background-color: #121826 !important;
+  color: var(--text-secondary) !important;
   font-size: 0.875rem;
   font-weight: 500;
   cursor: pointer;
@@ -228,14 +286,14 @@ main {
 }
 
 .filter-btn:hover {
-  border-color: var(--border-strong);
-  color: var(--text-primary);
+  border-color: var(--border-strong) !important;
+  color: var(--text-primary) !important;
 }
 
 .filter-btn.active {
-  background-color: var(--accent-soft);
-  border-color: var(--accent);
-  color: var(--accent);
+  background-color: var(--accent-soft) !important;
+  border-color: var(--accent) !important;
+  color: var(--accent) !important;
 }
 
 /* Cards & Grids */
@@ -248,8 +306,8 @@ main {
 .card {
   display: flex;
   flex-direction: column;
-  background-color: var(--bg-card);
-  border: 1px solid var(--border-color);
+  background-color: #121826 !important;
+  border: 1px solid #243047 !important;
   border-radius: var(--radius-md);
   padding: 1.35rem;
   transition: border-color var(--transition), background-color var(--transition),
@@ -257,8 +315,8 @@ main {
 }
 
 .card:hover {
-  border-color: var(--border-strong);
-  background-color: var(--bg-card-hover);
+  border-color: var(--border-strong) !important;
+  background-color: #192234 !important;
   transform: translateY(-2px);
 }
 
@@ -313,53 +371,6 @@ main {
   font-weight: 600;
 }
 
-/* Genre Overview Strip */
-.genre-cards-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(195px, 1fr));
-  gap: 0.9rem;
-  margin-bottom: 2rem;
-}
-
-.genre-card {
-  text-align: left;
-  background-color: var(--bg-secondary);
-  border: 1px solid var(--border-color);
-  border-radius: var(--radius-md);
-  padding: 1rem 1.1rem;
-  cursor: pointer;
-  transition: border-color var(--transition), background-color var(--transition);
-}
-
-.genre-card:hover {
-  border-color: var(--border-strong);
-  background-color: var(--bg-card);
-}
-
-.genre-card.active {
-  border-color: var(--accent);
-  background-color: var(--accent-soft);
-}
-
-.genre-card-title {
-  display: block;
-  font-size: 1rem;
-  font-weight: 600;
-  color: var(--text-primary);
-  margin-bottom: 0.25rem;
-}
-
-.genre-card.active .genre-card-title {
-  color: var(--accent);
-}
-
-.genre-card-desc {
-  display: block;
-  font-size: 0.82rem;
-  color: var(--text-secondary);
-  line-height: 1.4;
-}
-
 /* Empty State & Helpers */
 .empty-state {
   padding: 2.5rem 1.5rem;
@@ -376,7 +387,7 @@ main {
 /* Footer */
 .site-footer {
   border-top: 1px solid var(--border-color);
-  background-color: var(--bg-secondary);
+  background-color: #121826 !important;
   padding: 1.5rem 0;
 }
 
@@ -400,28 +411,76 @@ main {
   color: var(--accent);
 }
 
-/* Responsive */
-@media (max-width: 768px) {
-  .nav-toggle {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-  }
+/* =========================================================
+   UNIFIED NAVBAR (Matches Home / index.html Exactly)
+   ========================================================= */
+.site-header {
+  position: sticky !important;
+  top: 0 !important;
+  z-index: 1000 !important;
+  background-color: rgba(11, 15, 23, 0.94) !important;
+  backdrop-filter: blur(10px) !important;
+  border-bottom: 1px solid #243047 !important;
+}
 
-  .nav-links {
-    display: none;
-    position: absolute;
-    top: 64px;
-    left: 0;
-    right: 0;
-    flex-direction: column;
-    align-items: stretch;
-    padding: 0.75rem 1.25rem 1rem;
-    background-color: var(--bg-secondary);
-    border-bottom: 1px solid var(--border-color);
-  }
+.navbar,
+.nav-bar {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  flex-wrap: nowrap !important;
+  min-height: 64px !important;
+  max-width: 1120px !important;
+  margin: 0 auto !important;
+  padding: 0 1.25rem !important;
+  gap: 1rem !important;
+}
 
-  .nav-links.open {
-    display: flex;
-  }
+.brand {
+  display: flex !important;
+  align-items: center !important;
+  gap: 0.55rem !important;
+  white-space: nowrap !important;
+  flex-shrink: 0 !important;
+  font-size: 1.1rem !important;
+  font-weight: 700 !important;
+  color: #f8fafc !important;
+  text-decoration: none !important;
+}
+
+.nav-links {
+  display: flex !important;
+  flex-wrap: nowrap !important;
+  align-items: center !important;
+  gap: 0.35rem !important;
+  list-style: none !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+.nav-links a,
+.nav-link {
+  display: inline-block !important;
+  text-decoration: none !important;
+  font-size: 0.92rem !important;
+  font-weight: 500 !important;
+  color: #cbd5e1 !important;
+  padding: 0.4rem 0.65rem !important;
+  border-radius: 0.5rem !important;
+  white-space: nowrap !important;
+  transition: color 0.18s ease, background-color 0.18s ease !important;
+}
+
+.nav-links a:hover,
+.nav-link:hover {
+  color: #ffffff !important;
+  background-color: rgba(255, 255, 255, 0.06) !important;
+}
+
+.nav-links a.active,
+.nav-links a[aria-current="page"],
+.nav-link.active,
+.nav-link[aria-current="page"] {
+  color: #f8fafc !important;
+  background-color: rgba(255, 255, 255, 0.08) !important;
 }
