@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gear — Gaming Hub</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <script src="../js/script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="consoles.html" class="brand">
+        <span class="brand-mark" aria-hidden="true">GH</span>
+        <span>Gaming Hub</span>
+      </a>
+
+      <button
+        type="button"
+        class="nav-toggle"
+        data-nav-toggle
+        aria-expanded="false"
+        aria-controls="primary-nav"
+      >
+        Menu
+      </button>
+
+      <nav aria-label="Primary navigation">
+        <ul class="nav-links">
+  <li><a href="../index.html">Home</a></li>
+  <li><a href="trending.html">Trending</a></li>
+  <li><a href="gta6.html">GTA 6</a></li>
+  <li><a href="compare.html">Compare</a></li>
+  <li><a href="ratings.html">Ratings</a></li>
+  <li><a href="reviews.html">Reviews</a></li>
+  <li><a href="consoles.html">Consoles</a></li>
+  <li><a href="gear.html">Gear</a></li>
+  <li><a href="specs.html">Specs</a></li>
+  <li><a href="genres.html">Genres</a></li>
+  <li><a href="news.html">News</a></li>
+  <li><a href="contact.html">Contact</a></li>
+</ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <span class="eyebrow">Peripherals &amp; Displays</span>
+        <h1 class="page-title">Gaming Gear</h1>
+        <p class="page-subtitle">
+          Practical peripheral picks across headsets, controllers, keyboards, mice, and displays—focused on responsiveness, comfort, and daily reliability.
+        </p>
+
+        <div class="filter-bar" role="group" aria-label="Filter gear by category">
+          <button type="button" class="filter-btn is-active" data-filter="all" aria-pressed="true">All Gear</button>
+          <button type="button" class="filter-btn" data-filter="headsets" aria-pressed="false">Headsets</button>
+          <button type="button" class="filter-btn" data-filter="controllers" aria-pressed="false">Controllers</button>
+          <button type="button" class="filter-btn" data-filter="inputs" aria-pressed="false">Keyboards &amp; Mice</button>
+          <button type="button" class="filter-btn" data-filter="displays" aria-pressed="false">Displays</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2 class="section-title">Peripheral Lineup</h2>
+            <p class="section-desc">Filter by category to inspect connectivity, ergonomics, and practical use cases.</p>
+          </div>
+          <span class="result-count" data-result-count></span>
+        </div>
+
+        <div class="card-grid" data-filter-grid>
+          <article class="card" data-category="headsets">
+            <div class="card-top">
+              <div>
+                <h3 class="card-title">Arctis Nova Pro Wireless</h3>
+                <p class="card-meta">Dual-Wireless Gaming Headset</p>
+              </div>
+              <span class="badge badge--accent">Headset</span>
+            </div>
+            <p class="card-summary">
+              Low-latency 2.4 GHz audio paired with simultaneous Bluetooth and a hot-swappable dual-battery base station.
+            </p>
+            <dl class="spec-list">
+              <div class="spec-row">
+                <dt class="spec-label">Connection</dt>
+                <dd class="spec-value">2.4 GHz + Bluetooth</dd>
+              </div>
+              <div class="spec-row">
+                <dt class="spec-label">Battery</dt>
+                <dd class="spec-value">Dual Swappable</dd>
+              </div>
+              <div class="spec-row">
+                <dt class="spec-label">Noise Control</dt>
+                <dd class="spec-value">Active ANC</dd>
+              </div>
+            </dl>
+            <ul class="bullet-list">
+              <li>Zero charging downtime thanks to hot-swap battery dock</li>
+              <li>Mix game audio and phone Discord/calls at the same time</li>
+              <li>Dual USB inputs switch easily between PC and console</li>
+            </ul>
+            <p class="card-note">
+              <strong>Practical Highlight:</strong> Ideal multi-system headset for long sessions without cable clutter.
+            </p>
+          </article>
+
+          <article class="card" data-category="headsets">
+            <div class="card-top">
+              <div>
+                <h3 class="card-title">Cloud III Wireless</h3>
+                <p class="card-meta">Endurance Closed-Back Headset</p>
+              </div>
+              <span class="badge">Headset</span>
+            </div>
+            <p class="card-summary">
+              Comfort-first aluminum frame headset engineered for clear voice comms and multi-week battery endurance.
+            </p>
+            <dl class="spec-list">
+              <div class="spec-row">
+                <dt class="spec-label">Connection</dt>
+                <dd class="spec-value">2.4 GHz USB-C / A</dd>
+              </div>
+              <div class="spec-row">
+                <dt class="spec-label">Battery Life</dt>
+                <dd class="spec-value">Up to 120 Hours</dd>
+              </div>
+              <div class="spec-row">
+                <dt class="spec-label">Drivers</dt>
+                <dd class="spec-value">53 mm Angled</dd>
+              </div>
+            </dl>
+            <ul class="bullet-list">
+              <li>Plush memory-foam earcups with gentle clamping force</li>
+              <li>Detachable 10 mm boom mic with crisp noise rejection</li>
+              <li>Rarely needs charging even with daily gaming</li>
+            </ul>
+            <p class="card-note">
+              <strong>Practical Highlight:</strong> Best set-and-forget pick if comfort and battery life matter most.
+            </p>
+          </article>
+
+          <article class="card" data-category="controllers">
+            <div class="card-top">
+              <div>
+                <h3 class="card-title">DualSense Wireless</h3>
+                <p class="card-meta">Adaptive Haptic Controller</p>
+              </div>
+              <span class="badge badge--accent">Controller</span>
+            </div>
+            <p class="card-summary">
+              Ergonomic pad featuring variable trigger resistance, fine-grained voice-coil haptics, and built-in gyro aiming support.
+            </p>
+            <dl class="spec-list">
+              <div class="spec-row">
+                <dt class="spec-label">Compatibility</dt>
+                <dd class="spec-value">PS5 / PC / Mobile</dd>
+              </div>
+              <div class="spec-row">
+                <dt class="spec-label">Connectivity</dt>
+                <dd class="spec-value">USB-C / Bluetooth</dd>
+              </div>
+              <div class="spec-row">
+                <dt class="spec-label">Extras</dt>
+                <dd class="spec-value">Gyro + Touchpad</dd>
+              </div>
+            </dl>
+            <ul class="bullet-list">
+              <li>Symmetrical sticks with tactile face buttons and D-pad</li>
+              <li>Built-in mute switch and 3.5 mm headset pass-through</li>
+              <li>Full adaptive trigger support in supported PC ports</li>
+            </ul>
+            <p class="card-note">
+              <strong>Practical Highlight:</strong> Great all-rounder for PS5 and Steam Input gyro configurations.
+            </p>
+          </article>
+
+          <article class="card" data-category="controllers">
+            <div class="card-top">
+              <div>
+                <h3 class="card-title">Xbox Elite Series 2 Core</h3>
+                <p class="card-meta">Customizable Pro Controller</p>
+              </div>
+              <span class="badge badge--emerald">Controller</span>
+            </div>
+            <p class="card-summary">
+              Weighted asymmetrical gamepad with adjustable thumbstick tension, hair-trigger locks, and on-board profile switching.
+            </p>
+            <dl class="spec-list">
+              <div class="spec-row">
+                <dt class="spec-label">Compatibility</dt>
+                <dd class="spec-value">Xbox / Windows PC</dd>
+              </div>
+              <div class="spec-row">
+                <dt class="spec-label">Battery Life</dt>
+                <dd class="spec-value">Up to 40 Hours</dd>
+              </div>
+              <div class="spec-row">
+                <dt class="spec-label">Profiles</dt>
+                <dd class="spec-value">3 On-Board Slots</dd>
+              </div>
+            </dl>
+            <ul class="bullet-list">
+              <li>3-step trigger locks cut travel distance for shooters</li>
+              <li>Wrap-around rubberized grip resists hand fatigue</li>
+              <li>Native plug-and-play support across Windows titles</li>
+            </ul>
+            <p class="card-note">
+              <strong>Practical Highlight:</strong> Reliable native Windows/Xbox feel with long rechargeable battery life.
+            </p>
+          </article>
+
+          <article class="card" data-category="inputs">
+            <div class="card-top">
+              <div>
+                <h3 class="card-title">Wooting 60HE+</h3>
+                <p class="card-meta">Hall-Effect Rapid Trigger Keyboard</p>
+              </div>
+              <span class="badge badge--amber">Keyboard</span>
+            </div>
+            <p class="card-summary">
+              Compact 60% magnetic-switch board offering adjustable actuation points and instant key reset for competitive movement.
+            </p>
+            <dl class="spec-list">
+              <div class="spec-row">
+                <dt class="spec-label">Layout</dt>
+                <dd class="spec-value">60% Compact</dd>
+              </div>
+              <div class="spec-row">
+                <dt class="spec-label">Switches</dt>
+                <dd class="spec-value">Lekker Hall Effect</dd>
+              </div>
+              <div class="spec-row">
+                <dt class="spec-label">Actuation</dt>
+                <dd class="spec-value">0.1–4.0 mm Tunable</dd>
+              </div>
+            </dl>
+            <ul class="bullet-list">
+              <li>Rapid Trigger resets keys immediately upon upward lift</li>
+              <li>Browser-based Wootility configurator—no background bloat</li>
+              <li>Frees generous desk space for wide mouse sweeps</li>
+            </ul>
+            <p class="card-note">
+              <strong>Practical Highlight:</strong> Standout choice for tactical shooters and rhythm games with clean software.
+            </p>
+          </article>
+
+          <article class="card" data-category="inputs">
+            <div class="card-top">
+              <div>
+                <h3 class="card-title">G Pro X Superlight 2</h3>
+                <p class="card-meta">60 g Wireless Esports Mouse</p>
+              </div>
+              <span class="badge badge--accent">Mouse</span>
+            </div>
+            <p class="card-summary">
+              Safe symmetrical shell at 60 grams with optical-mechanical switches, crisp tracking, and multi-day wireless battery.
+            </p>
+            <dl class="spec-list">
+              <div class="spec-row">
+                <dt class="spec-label">Weight</dt>
+                <dd class="spec-value">60 g</dd>
+              </div>
+              <div class="spec-row">
+                <dt class="spec-label">Polling Rate</dt>
+                <dd class="spec-value">Up to 4000 Hz</dd>
+              </div>
+              <div class="spec-row">
+                <dt class="spec-label">Battery Life</dt>
+                <dd class="spec-value">~95 Hours (1 kHz)</dd>
+              </div>
+            </dl>
+            <ul class="bullet-list">
+              <li>Neutral shape suits claw, fingertip, and relaxed palm grips</li>
+              <li>Optical primary switches eliminate double-click wear</li>
+              <li>USB-C charging with large low-friction PTFE skates</li>
+            </ul>
+            <p class="card-note">
+              <strong>Practical Highlight:</strong> Predictable shape and lightweight agility without honeycomb cutouts.
+            </p>
+          </article>
+
+          <article class="card" data-category="displays">
+            <div class="card-top">
+              <div>
+                <h3 class="card-title">27" 1440p 240 Hz OLED</h3>
+                <p class="card-meta">High-Speed Gaming Monitor</p>
+              </div>
+              <span class="badge badge--emerald">Display</span>
+            </div>
+            <p class="card-summary">
+              Near-instantaneous pixel response with per-pixel contrast, making fast camera pans razor sharp and dark scenes legible.
+            </p>
+            <dl class="spec-list">
+              <div class="spec-row">
+                <dt class="spec-label">Resolution</dt>
+                <dd class="spec-value">2560 × 1440</dd>
+              </div>
+              <div class="spec-row">
+                <dt class="spec-label">Refresh / Response</dt>
+                <dd class="spec-value">240 Hz / 0.03 ms</dd>
+              </div>
+              <div class="spec-row">
+                <dt class="spec-label">Sync</dt>
+                <dd class="spec-value">VRR / FreeSync / G-Sync</dd>
+              </div>
+            </dl>
+            <ul class="bullet-list">
+              <li>True blacks with zero IPS glow or backlight bleed</li>
+              <li>1440p balances sharp text with achievable high frame rates</li>
+              <li>Motion clarity rivals much higher-Hz LCD panels</li>
+            </ul>
+            <p class="card-note">
+              <strong>Practical Highlight:</strong> Sweet-spot monitor tier for both competitive shooters and atmospheric RPGs.
+            </p>
+          </article>
+
+          <article class="card" data-category="displays">
+            <div class="card-top">
+              <div>
+                <h3 class="card-title">32" 4K 144 Hz Fast IPS</h3>
+                <p class="card-meta">Hybrid Work &amp; Console Monitor</p>
+              </div>
+              <span class="badge">Display</span>
+            </div>
+            <p class="card-summary">
+              Crisp 4K pixel density for productivity and console HDMI 2.1 gaming without OLED burn-in worries during static desktop work.
+            </p>
+            <dl class="spec-list">
+              <div class="spec-row">
+                <dt class="spec-label">Resolution</dt>
+                <dd class="spec-value">3840 × 2160</dd>
+              </div>
+              <div class="spec-row">
+                <dt class="spec-label">Inputs</dt>
+                <dd class="spec-value">HDMI 2.1 + DP 1.4</dd>
+              </div>
+              <div class="spec-row">
+                <dt class="spec-label">Panel</dt>
+                <dd class="spec-value">Fast IPS</dd>
+              </div>
+            </dl>
+            <ul class="bullet-list">
+              <li>Razor-sharp subpixel text for coding, study, and editing</li>
+              <li>Full-bandwidth HDMI 2.1 supports PS5 &amp; Xbox at 4K 120 Hz</li>
+              <li>High sustained brightness for sunlit rooms</li>
+            </ul>
+            <p class="card-note">
+              <strong>Practical Highlight:</strong> Best single-screen setup if your desk doubles for daily work and console play.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2 class="section-title">Practical Buying Checklist</h2>
+            <p class="section-desc">Three quick checks before upgrading peripherals.</p>
+          </div>
+        </div>
+
+        <div class="card-grid card-grid--3">
+          <article class="card">
+            <h3 class="card-title">1. Match Polling to Your Display</h3>
+            <p class="card-summary">
+              A 1000 Hz mouse or 120 Hz controller feels responsive on any system; 4000 Hz+ mice show measurable benefit mainly on 240 Hz+ monitors.
+            </p>
+          </article>
+          <article class="card">
+            <h3 class="card-title">2. Prioritize Comfort Over RGB</h3>
+            <p class="card-summary">
+              Headset clamp pressure, mouse grip width, and monitor height adjustment impact multi-hour sessions far more than lighting extras.
+            </p>
+          </article>
+          <article class="card">
+            <h3 class="card-title">3. Check Multi-Device Inputs</h3>
+            <p class="card-summary">
+              If you share a desk between a PC and console, look for HDMI 2.1 monitors and headsets with dual wireless or USB-C dongles.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-brand"><strong>Gaming Hub</strong> — Clean hardware &amp; platform reference.</p>
+      <nav aria-label="Footer navigation" class="footer-links">
+        <a href="consoles.html">Consoles</a>
+        <a href="gear.html" class="active">Gear</a>
+        <a href="specs.html">Specs</a>
+      </nav>
+      <p class="footer-copy">Built with semantic HTML, shared CSS, and vanilla JavaScript.</p>
+    </div>
+  </footer>
+</body>
+</html>
